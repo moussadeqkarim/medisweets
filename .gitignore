@@ -1,0 +1,7 @@
+.next
+node_modules
+out
+.env*
+*.log
+next-dev*.log
+legacy-static-backup/
